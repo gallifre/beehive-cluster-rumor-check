@@ -1,0 +1,17 @@
+{
+  "name": "beehive-cluster-rumor-check",
+  "owner": {
+    "name": "Beehive Cluster",
+    "url": "https://beehive-cluster.pages.dev"
+  },
+  "description": "The rumor-check skill from Beehive Cluster.",
+  "plugins": [
+    {
+      "name": "beehive-cluster-rumor-check",
+      "source": "./",
+      "description": "From Beehive Cluster: lets an agent judge whether a rumor, forwarded message, screenshot or viral image is true, claim by claim, with sources and an eight-level rating.",
+      "version": "1.0.0",
+      "category": "research"
+    }
+  ]
+}

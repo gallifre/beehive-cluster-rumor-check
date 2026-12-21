@@ -1,0 +1,13 @@
+{
+  "name": "beehive-cluster-rumor-check",
+  "version": "1.0.0",
+  "description": "From Beehive Cluster: lets an agent judge whether a rumor, forwarded message, screenshot or viral image is true, claim by claim, with sources and an eight-level rating.",
+  "author": {
+    "name": "Beehive Cluster",
+    "url": "https://beehive-cluster.pages.dev"
+  },
+  "homepage": "https://github.com/gallifre/beehive-cluster-rumor-check",
+  "repository": "https://github.com/gallifre/beehive-cluster-rumor-check",
+  "license": "MIT",
+  "keywords": ["fact-check", "rumor", "misinformation", "verification", "skill"]
+}
